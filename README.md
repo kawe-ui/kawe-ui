@@ -7,4 +7,5 @@ enjoy with miyuki takara
 :)
 
 
-https://c.tenor.com/fDmE9QM830UAAAAC/tenor.gif
+![Miyuki Takara Dance](https://media1.tenor.com/m/fDmE9QM830UAAAAC/miyuki-takara-dance-funny-dance-reddit-dance.gif)
+
